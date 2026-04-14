@@ -1,0 +1,126 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+    color: #eee;
+    letter-spacing: 1px;
+}
+
+body{
+    background-color: #222;
+}
+
+.hide{
+    display: none;
+}
+
+
+/* header section */
+
+.head{
+    margin-bottom: 30px;
+}
+
+.content{
+    margin: 0 7%;
+}
+
+.head{
+    text-align: center;
+}
+
+.head h1{
+    font-weight: 550;
+    line-height: 30px;
+}
+
+.head h2{
+    font-weight: 400;
+    line-height: 7px;
+    font-size: 19px;
+}
+
+/* inputs section */
+
+
+.price input{
+    width: 20%;
+}
+
+#total{
+    background-color: #aa0000;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+#total::before{
+    content: "Total: ";
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input{
+    border-radius: 8px;
+    padding: 5px;
+    border: none;
+    background-color: #111;
+    padding-left: 10px;
+    outline-color: #ccc;
+}
+
+input:focus{
+    background-color: #000;
+    transform: scale(1.05)
+}
+
+button{
+    border-radius: 30px;
+    padding: 5px;
+    border: none;
+    background-color: #6803b6;
+    transition: 0.4s;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: #a700b9;
+    scale: 1.05;
+}
+
+button:active{
+    background-color: purple;
+    transition: 0s;
+}
+
+/* search section */
+
+.search{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filter{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.filter button{
+    width: 45%;
+}
+
+table{
+    text-align: center;
+}
+
+th,td{
+    padding: 5px;
+}
+

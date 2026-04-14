@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUDS Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="content">
+
+
+        <div class="head">
+            <h1>CRUDS</h1>
+            <h2>PRODUCT MANAGEMENT SYSTEM</h2>
+        </div>
+
+        <div class="inputs">
+            <input focus type="text" id="title" placeholder="title" required>
+
+            <div class="price">
+                <input focus onmouseup="getTotalPrice()" onkeyup="getTotalPrice()" type="number" min="0" id="price" placeholder="price" required>
+                <input focus onmouseup="getTotalPrice()" onkeyup="getTotalPrice()" type="number" min="0" id="taxes" placeholder="taxes" required>
+                <input focus onmouseup="getTotalPrice()" onkeyup="getTotalPrice()" type="number" min="0" id="ads" placeholder="ads" required>
+                <input focus onmouseup="getTotalPrice()" onkeyup="getTotalPrice()" type="number" min="0" id="discount" placeholder="discount">
+                <small id="total"></small>
+            </div>
+
+            <input focus type="number" id="amount" placeholder="amount" min="0" required>
+            <input focus type="text" id="category" placeholder="category" required>
+            <button onclick="createItem()" id="create">Create</button>
+
+        </div>
+
+        <div class="search">
+            <input onkeyup="searchData(this.value)" type="text" id="search-bar" placeholder="search">
+            <div class="filter">
+                <button onclick="getSearchMode(this.id)" id="title">Search By Title</button>
+                <button onclick="getSearchMode(this.id)" id="category">Search By Category</button>
+            </div>
+            <button onclick="deleteAll()" id="delete" class="">Delete All</button>
+
+            <table class="">
+                <tr>
+                    <th>ID</th>
+                    <th>TITLE</th>
+                    <th>PRICE</th>
+                    <th>TAX</th>
+                    <th>ADS</th>
+                    <th>DISCOUNT</th>
+                    <th>TOTAL</th>
+                    <th>CATEGORY</th>
+                    <th>UPDATE</th>
+                    <th>DELETE</th>
+                </tr>
+                
+                <tbody id="tbody">
+                    <!-- <tr>
+                        <td>1</td>
+                        <td>iphone 16 pro max</td>
+                        <td>65000</td>
+                        <td>6000</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>72000</td>
+                        <td>phone</td>
+                        <td><button id="update">UPDATE</button></td>
+                        <td><button id="delete">DELETE</button></td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>iphone 16 pro max</td>
+                        <td>65000</td>
+                        <td>6000</td>
+                    <td>1000</td>
+                        <td>2000</td>
+                        <td>72000</td>
+                        <td>phone</td>
+                        <td><button id="update">UPDATE</button></td>
+                        <td><button id="delete">DELETE</button></td>
+                    </tr>   -->
+                </tbody>
+                
+
+            </table>
+
+        </div>
+
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
